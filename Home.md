@@ -84,4 +84,4 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## Screenshots
 
-![App_Screenshot](./assets/screen.png)
+![App_Screenshot](https://github.com/Sarwarhridoy4/Youtube_Video_Downloader/blob/production/assets/screen.png)
